@@ -1,2 +1,17 @@
-# Islamic-history-wesite
-A static website about Islamic History in Urdu. Includes articles, historical timeline, and educational resources.اسلامی تاریخ پر مبنی ویب سائٹ، جس میں مضامین، تاریخی ٹائم لائن اور تعلیمی معلومات شامل ہیں۔ 
+# Islamic History Website (اردو)
+
+یہ ویب سائٹ اسلامی تاریخ پر مبنی ہے، جس میں مضامین، تاریخی ٹائم لائن، اور تعلیمی معلومات شامل ہیں۔
+
+## Features
+- اردو مضامین
+- اسلامی تاریخ کی ٹائم لائن
+- موبائل اور ڈیسک ٹاپ friendly ڈیزائن
+- AdSense کے لیے تیار اسٹرکچر
+
+## How to Use
+1. Repository کو download یا clone کریں
+2. `index.html` فائل کھول کر ویب سائٹ دیکھیں
+3. اگر آپ اپنی ویب سائٹ Deploy کرنا چاہتے ہیں تو Vercel یا Netlify استعمال کریں
+
+## Purpose
+یہ ویب سائٹ تعلیمی مقصد کے لیے بنائی گئی ہے تاکہ اسلامی تاریخ کو آسان اردو میں عام کیا جا سکے۔
